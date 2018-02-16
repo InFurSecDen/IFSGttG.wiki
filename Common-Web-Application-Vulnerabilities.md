@@ -1,0 +1,15 @@
+# SQL injection
+
+[See OWASP SQL Injection](https://www.owasp.org/index.php/Top_10-2017_A1-Injection)
+
+## Prevention
+
+# XSS
+
+[See OWASP XSS](https://www.owasp.org/index.php/Top_10-2017_A7-Cross-Site_Scripting_(XSS))
+
+## Prevention
+
+# Command injection
+
+[See OWASP Command Injection](https://www.owasp.org/index.php/Command_Injection)
