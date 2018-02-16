@@ -5,4 +5,4 @@
 ### Protection against ransomware.
 
 ### Recovery from ransomware.
-Malware Hunter Team has a [https://id-ransomware.malwarehunterteam.com/](page to help ID Ransomware) and if there is a decryptor for your ransomwared files.
+Malware Hunter Team has a [site to help ID Ransomware](https://id-ransomware.malwarehunterteam.com/) and if there is a decryptor for your ransomwared files.
