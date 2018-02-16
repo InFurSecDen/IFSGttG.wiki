@@ -1,0 +1,1 @@
+[Abusing DCOM for lateral movement](https://www.cybereason.com/blog/dcom-lateral-movement-techniques)
