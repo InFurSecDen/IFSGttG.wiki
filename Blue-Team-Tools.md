@@ -6,3 +6,7 @@ Passive DNS/Logging DNS on windows: [Network Forensics with Windows DNS Analytic
 OS Query + ELK + Kolide Fleet: [Threat hunting with ELK+OS Query](https://jordanpotti.com/2018/02/16/elk-osquery-kolide-fleet-love/)
 
 DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
+
+# Adblocking
+
+[Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
