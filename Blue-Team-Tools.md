@@ -1,3 +1,5 @@
 PAW: [MS Privileged Access Workstations](https://github.com/unassassinable/PAW)
 
 Passive DNS/Logging DNS on windows: [Network Forensics with Windows DNS Analytical Logging](https://blogs.technet.microsoft.com/teamdhcp/2015/11/23/network-forensics-with-windows-dns-analytical-logging/)
+
+OS Query + ELK + Kolide Fleet: [Threat hunting with ELK+OS Query](https://jordanpotti.com/2018/02/16/elk-osquery-kolide-fleet-love/)
