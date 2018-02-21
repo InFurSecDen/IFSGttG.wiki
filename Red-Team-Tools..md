@@ -3,3 +3,5 @@
 [CSS keylogger](https://github.com/maxchehab/CSS-Keylogging)
 
 [Linux ASLR bypass](https://github.com/blackzert/aslur) (untested)
+
+[Responder ](https://github.com/SpiderLabs/Responder) is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication.
