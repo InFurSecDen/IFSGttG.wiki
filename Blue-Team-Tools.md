@@ -13,3 +13,6 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 # AWS
 [Duo Cloudmapper](https://duo.com/blog/introducing-cloudmapper-an-aws-visualization-tool)
+
+# Patching
+[Secunia PSI](https://secuniaresearch.flexerasoftware.com/support/download/)
