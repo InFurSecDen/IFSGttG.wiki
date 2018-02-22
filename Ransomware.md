@@ -2,6 +2,7 @@
 
 [.saturn](https://www.bleepingcomputer.com/news/security/new-saturn-ransomware-actively-infecting-victims/)- 2018-02-17. No decryptor available.
 
+[annabelle](https://www.bleepingcomputer.com/news/security/the-annabelle-ransomware-is-a-horrific-mess/)
 
 ### Methods used to drop ransomware.
 
