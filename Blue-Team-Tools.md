@@ -16,3 +16,6 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 # Patching
 [Secunia PSI](https://secuniaresearch.flexerasoftware.com/support/download/)
+
+# Malware analysis
+[pestudio](https://winitor.com/index.html)
