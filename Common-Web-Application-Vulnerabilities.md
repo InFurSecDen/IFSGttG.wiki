@@ -17,3 +17,6 @@
 
 # General
 [Quick Security Checklist for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
+
+# XML
+See if JSON endpoints also take XML and then [XXE them](https://blog.netspi.com/playing-content-type-xxe-json-endpoints/)
