@@ -9,6 +9,7 @@
 [See OWASP XSS](https://www.owasp.org/index.php/Top_10-2017_A7-Cross-Site_Scripting_(XSS))
 
 ## Prevention
+[Quick Security Checklist for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
 
 # Command injection
 
