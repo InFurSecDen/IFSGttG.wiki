@@ -14,3 +14,6 @@
 # Command injection
 
 [See OWASP Command Injection](https://www.owasp.org/index.php/Command_Injection)
+
+# General
+[Quick Security Checklist for developers](https://github.com/FallibleInc/security-guide-for-developers/blob/master/security-checklist.md)
