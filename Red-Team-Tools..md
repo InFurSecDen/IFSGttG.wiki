@@ -9,3 +9,7 @@
 Automate getting AD creds if you're on an internal network but outside the AD "environment". [Icebreaker. ](https://github.com/DanMcInerney/icebreaker)
 
 [List of found/open S3 buckets](sharestuff.s3.amazonaws.com)
+
+# Burp
+
+[Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
