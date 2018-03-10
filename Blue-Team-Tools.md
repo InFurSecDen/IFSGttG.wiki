@@ -14,6 +14,10 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 # AWS
 [Duo Cloudmapper](https://duo.com/blog/introducing-cloudmapper-an-aws-visualization-tool)
 
+[Duo Cloudtracker](https://duo.com/blog/introducing-cloudtracker-an-aws-cloudtrail-log-analyzer)
+
+[CIS AWS best practices checker](https://github.com/toniblyx/prowler)
+
 # Patching
 [Secunia PSI](https://secuniaresearch.flexerasoftware.com/support/download/)
 
