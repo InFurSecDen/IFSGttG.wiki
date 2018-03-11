@@ -9,6 +9,8 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [Open Proxy IP Checker](https://github.com/mthbernardes/ipChecker)
 
+[Attack Surface Reduction in windows 10](https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/attack-surface-reduction-exploit-guard)
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
