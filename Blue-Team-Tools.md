@@ -7,6 +7,8 @@ OS Query + ELK + Kolide Fleet: [Threat hunting with ELK+OS Query](https://jordan
 
 DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
+[Open Proxy IP Checker](https://github.com/mthbernardes/ipChecker)
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
