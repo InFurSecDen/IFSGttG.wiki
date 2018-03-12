@@ -10,6 +10,7 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 
 [List of found/open S3 buckets](sharestuff.s3.amazonaws.com)
 
+[Blind XSS testing framework](https://github.com/ssl/ezXSS)
 # Burp
 
 [Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
