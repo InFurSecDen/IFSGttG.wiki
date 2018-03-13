@@ -11,6 +11,8 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [Attack Surface Reduction in windows 10](https://docs.microsoft.com/en-us/windows/security/threat-protection/windows-defender-exploit-guard/attack-surface-reduction-exploit-guard)
 
+[RITA](https://www.blackhillsinfosec.com/projects/rita/) Real Intel THreat Analysis. Ingests bro logs, spits out threat intel.
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
