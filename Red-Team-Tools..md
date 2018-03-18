@@ -19,3 +19,7 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 [Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
 
 [Guppy Proxy](https://github.com/roglew/guppy-proxy) free alternative to Burp.
+
+# C&C
+
+[AD as C&C](https://akijosberryblog.wordpress.com/2018/03/17/active-directory-as-a-c2-command-control/)
