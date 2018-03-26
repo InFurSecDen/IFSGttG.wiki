@@ -15,6 +15,8 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [RITA](https://www.blackhillsinfosec.com/projects/rita/) Real Intel THreat Analysis. Ingests bro logs, spits out threat intel.
 
+[XSS auditing.](https://scotthelme.co.uk/introducing-xss-reporting-to-report-uri/)
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
