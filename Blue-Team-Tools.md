@@ -33,3 +33,5 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 # Malware analysis
 [pestudio](https://winitor.com/index.html)
+
+****[FLOSS](http://www.osdfcon.org/presentations/2017/Ballenthin-FLOSS-like-a-boss.pdf)**** A better strings for extracting obfuscated strings from malware.
