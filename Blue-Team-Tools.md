@@ -18,6 +18,9 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 [XSS auditing.](https://scotthelme.co.uk/introducing-xss-reporting-to-report-uri/)
 
 [Microsoft ATA - Lateral movement detection](https://docs.microsoft.com/en-us/advanced-threat-analytics/use-case-lateral-movement-path)
+
+[List of hardening steps for various apps](https://iase.disa.mil/stigs/Pages/a-z.aspx) from the DoD
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
