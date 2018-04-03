@@ -1,3 +1,5 @@
 [RCE in GoAhead webserver](https://www.elttam.com.au/blog/goahead/)
 
 [New way to exploit meltdown/spectre](https://arxiv.org/abs/1802.03802)
+
+XSS - [Edge Side Includes](http://gosecure.net/2018/04/03/beyond-xss-edge-side-include-injection/)
