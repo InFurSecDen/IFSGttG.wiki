@@ -14,6 +14,8 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 
 [Powershell Empire](https://github.com/EmpireProject/Empire)
 
+[Powershell runspace post exploit tookkit](https://www.hack4.net/2018/04/p0wnedshell-powershell-runspace-post.html)
+
 # Burp
 
 [Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
