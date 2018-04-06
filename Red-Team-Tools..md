@@ -25,3 +25,6 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 # C&C
 
 [AD as C&C](https://akijosberryblog.wordpress.com/2018/03/17/active-directory-as-a-c2-command-control/)
+
+
+[Proxy stuff over HTTPS websockets](https://github.com/google/huproxy)
