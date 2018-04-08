@@ -23,6 +23,8 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [Vulnerability/static analysis of containers](https://github.com/coreos/clair)
 
+[Living off the land/fileless attacks](https://www.symantec.com/content/dam/symantec/docs/security-center/white-papers/istr-living-off-the-land-and-fileless-attack-techniques-en.pdf)
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
