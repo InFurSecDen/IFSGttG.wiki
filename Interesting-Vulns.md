@@ -3,3 +3,5 @@
 [New way to exploit meltdown/spectre](https://arxiv.org/abs/1802.03802)
 
 XSS - [Edge Side Includes](http://gosecure.net/2018/04/03/beyond-xss-edge-side-include-injection/)
+
+[Chimay Red](https://www.exploit-db.com/exploits/44283/?rss) mikrotik exploit via CIA vault7
