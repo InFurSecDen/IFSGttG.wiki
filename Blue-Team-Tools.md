@@ -21,6 +21,8 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [List of hardening steps for various apps](https://iase.disa.mil/stigs/Pages/a-z.aspx) from the DoD
 
+[Vulnerability/static analysis of containers](https://github.com/coreos/clair)
+
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
