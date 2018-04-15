@@ -13,3 +13,5 @@ Proxy/TOR IP [checker](https://github.com/mthbernardes/ipChecker)
 [GreyNoise IO](https://viz.greynoise.io/table) lists all the scanners they see.
 
 [OCCRP Data ](https://data.occrp.org/) public/leaks
+
+[Scan github for secrets](http://www.kitploit.com/2018/04/git-all-secrets-tool-to-capture-all-git.html)
