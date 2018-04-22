@@ -20,6 +20,7 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 
 [DCOM lateral movement](https://www.cybereason.com/blog/dcom-lateral-movement-techniques)
 
+[Execute stuff from ADS streams](https://gist.github.com/api0cradle/cdd2d0d0ec9abb686f0e89306e277b8f)
 # Burp
 
 [Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
