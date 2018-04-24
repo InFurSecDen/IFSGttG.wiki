@@ -24,6 +24,7 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 
 [Bloodhound](https://github.com/BloodHoundAD/BloodHound/releases/tag/1.5.2) Exploring windows AD networks re cred abuse
 
+[Phishing with TOTP - evilginx](https://github.com/kgretzky/evilginx)
 # Burp
 
 [Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
