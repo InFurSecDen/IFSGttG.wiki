@@ -41,3 +41,6 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 
 
 [Proxy stuff over HTTPS websockets](https://github.com/google/huproxy)
+
+# Passwords
+[CASM](https://github.com/Cynosureprime/chasm) Character aware split method.
