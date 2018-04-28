@@ -29,6 +29,8 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 [Run binaries as SYSTEM with signed nvidia binary](http://sysadminconcombre.blogspot.com/2018/04/run-system-commands-through-nvidia.html)
 
 [Evil via all the things](https://github.com/ytisf/PyExfil/blob/master/README.md)
+
+[Phish devs that use git](https://github.com/giovanifss/Gitmails)
 # Burp
 
 [Find vulnerable javascript libraries plugin](https://portswigger.net/bappstore/36238b534a78494db9bf2d03f112265c)
