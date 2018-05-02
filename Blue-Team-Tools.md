@@ -25,6 +25,7 @@ DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [Living off the land/fileless attacks](https://www.symantec.com/content/dam/symantec/docs/security-center/white-papers/istr-living-off-the-land-and-fileless-attack-techniques-en.pdf)
 
+Microsoft powershell tools to mimic [various types of attacks](https://blogs.technet.microsoft.com/motiba/2018/04/09/invoke-adversary-simulating-adversary-operations/)
 # Adblocking
 
 [Pi-Hole](https://pi-hole.net/) network wide DNS based adblocking script, uses dnsmasq and optional DHCP server.
