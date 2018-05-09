@@ -10,6 +10,8 @@ Abusing IPv6 to do MITM on ipv4 only networks. [https://blog.fox-it.com/2018/01/
 
 [Responder ](https://github.com/SpiderLabs/Responder) is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication.
 
+[Random WinPwnages](https://github.com/rootm0s/WinPwnage)
+
 Automate getting AD creds if you're on an internal network but outside the AD "environment". [Icebreaker. ](https://github.com/DanMcInerney/icebreaker)
 
 [List of found/open S3 buckets](sharestuff.s3.amazonaws.com)
