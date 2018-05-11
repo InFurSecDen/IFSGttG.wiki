@@ -50,3 +50,5 @@ Automate getting AD creds if you're on an internal network but outside the AD "e
 
 # Passwords
 [CASM](https://github.com/Cynosureprime/chasm) Character aware split method.
+
+[SQLI injection cheat sheet](ttps://www.netsparker.com/blog/web-security/sql-injection-cheat-sheet/)
