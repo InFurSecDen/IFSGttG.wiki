@@ -37,6 +37,8 @@ Microsoft powershell tools to mimic [various types of attacks](https://blogs.tec
 
 [CIS AWS best practices checker](https://github.com/toniblyx/prowler)
 
+[Find all public IPs tied/in use by a AWS account](https://github.com/arkadiyt/aws_public_ips/)
+
 # Patching
 [Secunia PSI](https://secuniaresearch.flexerasoftware.com/support/download/)
 
