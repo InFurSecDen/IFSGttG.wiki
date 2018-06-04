@@ -7,6 +7,7 @@ Passive DNS/Logging DNS on windows: [Network Forensics with Windows DNS Analytic
 
 OS Query + ELK + Kolide Fleet: [Threat hunting with ELK+OS Query](https://jordanpotti.com/2018/02/16/elk-osquery-kolide-fleet-love/)
 
+OLE Toy for MS docs: [https://github.com/renyxa/re-lab/tree/master/oletoy](https://github.com/renyxa/re-lab/tree/master/oletoy)
 DNS greylisting: [Foghorn](https://github.com/hasameli/foghorn)
 
 [Open Proxy IP Checker](https://github.com/mthbernardes/ipChecker)
